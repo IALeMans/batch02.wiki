@@ -20,6 +20,8 @@ Welcome to the batch02 wiki!
 * titre de séjour «Vincent»
 * autres : documents précédents qualité médiocre (mal cadrés, effacés, qualité basse) + portraits, couverture magazine, carte étudiant, carte mutuelle, carte chasse, carte européenne assurance maladie, carte bancaire, "bruit" «VIncent»
 
+==> à déposer/récupérer sur https://famille-mairesse.fr/nextcloud/index.php/s/5uC0RifEMdCnsUG
+
 # préparation de données 
 * dedoublonnage images «Augustin»
 * retailler images addon «Augustin» [imagemagick] [demo en python] objectif 300x300
