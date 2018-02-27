@@ -3,7 +3,7 @@ Welcome to the batch02 wiki!
 # objectifs master class
 * scénario : service administratif, documents clients en entrée (pj mail), prétraiter les entrées
 * gagner du temps lors de l'étape de modération + les modérateurs participent à l'amélioration du modèle en detectant nouveaux cas
-* principe theorique : base de l'entrainement (random init, pas de connaissance, amélio itérative) [gif illustratifs apprentissage atari / mario], base de la classification [catégories + cas ratés + threshold], que fait un algo apprenant, stat, training et validation set, overfit*underfit
+* principe theorique : base de l'entrainement (random init, pas de connaissance, amélio itérative) [gif illustratifs apprentissage atari / mario], base de la classification [catégories + cas ratés + threshold], que fait un algo apprenant, stat, training et validation set, overfit*underfit, faux positif, prévoir l'erreur dans le processus métier
 * data préparation : documenter et expliquer notre propre préparation (story telling) + métriques, amorcer la pompe et amélioration itérative, dataset training, test et validation [le pourquoi]
 * classification : entrainement et evaluation du modele
 * passer en prod [tuto tensorflow daily upgrade]
