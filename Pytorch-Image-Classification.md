@@ -14,14 +14,14 @@ Welcome to the batch02 wiki!
 * >> fast.ai CNN
 
 # sources : to be balanced!
-* carte identité : tous pays
-* passeports : tous pays [pages interieures]
-* permis de conduire
-* titre de séjour
-* autres : documents précédents qualité médiocre (mal cadrés, effacés, qualité basse) + portraits, couverture magazine, carte étudiant, carte mutuelle, carte chasse, carte européenne assurance maladie, carte bancaire, "bruit"
+* carte identité : tous pays «Augustin»
+* passeports : tous pays [pages interieures] «Antoine»
+* permis de conduire «Antoine»
+* titre de séjour «Vincent»
+* autres : documents précédents qualité médiocre (mal cadrés, effacés, qualité basse) + portraits, couverture magazine, carte étudiant, carte mutuelle, carte chasse, carte européenne assurance maladie, carte bancaire, "bruit" «VIncent»
 
-# préparation de données
-* dedoublonnage images
-* filtrer sur résolution [imagemagick]
+# préparation de données 
+* dedoublonnage images «Augustin»
+* retailler images addon «Augustin» [imagemagick] [demo en python] objectif 300x300
 
 # dépot sur NAS
