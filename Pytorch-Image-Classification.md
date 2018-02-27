@@ -1,6 +1,6 @@
 Welcome to the batch02 wiki!
 
-#objectifs master class
+# objectifs master class
 * scénario : service administratif, documents clients en entrée (pj mail), prétraiter les entrées
 * gagner du temps lors de l'étape de modération + les modérateurs participent à l'amélioration du modèle en detectant nouveaux cas
 * principe theorique : base de l'entrainement (random init, pas de connaissance, amélio itérative) [gif illustratifs apprentissage atari / mario], base de la classification [catégories + cas ratés + threshold], que fait un algo apprenant, stat, training et validation set, overfit*underfit
@@ -12,15 +12,15 @@ Welcome to the batch02 wiki!
 * https://becominghuman.ai/almost-any-image-classification-problem-using-pytorch-i-am-in-love-with-pytorch-26c7aa979ec4
 * http://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html
 
-sources : to be balanced!
+# sources : to be balanced!
 * carte identité : tous pays
 * passeports : tous pays [pages interieures]
 * permis de conduire
 * titre de séjour
 * autres : documents précédents qualité médiocre (mal cadrés, effacés, qualité basse) + portraits, couverture magazine, carte étudiant, carte mutuelle, carte chasse, carte européenne assurance maladie, carte bancaire, "bruit"
 
-préparation de données
+# préparation de données
 * dedoublonnage images
 * filtrer sur résolution [imagemagick]
 
-dépot sur NAS
+# dépot sur NAS
