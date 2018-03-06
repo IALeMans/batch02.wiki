@@ -14,11 +14,15 @@ Welcome to the batch02 wiki!
 * >> fast.ai CNN
 
 # sources : to be balanced!
-* carte identité : tous pays «Augustin»
+downloadés : todo = nettoyage + resize
+* carte identité 
+* permis de conduire
+* titre de séjour
+* carte bancaire (bruit)
+
+to download :
 * passeports : tous pays [pages interieures] «Antoine»
-* permis de conduire «Antoine»
-* titre de séjour «Vincent»
-* autres : documents précédents qualité médiocre (mal cadrés, effacés, qualité basse) + portraits, couverture magazine, carte étudiant, carte mutuelle, carte chasse, carte européenne assurance maladie, carte bancaire, "bruit" «VIncent»
+* autres : documents précédents qualité médiocre (mal cadrés, effacés, qualité basse) + portraits, couverture magazine, carte étudiant, carte mutuelle, carte chasse, carte européenne assurance maladie, carte bancaire, "bruit" «Vincent»
 
 ==> à déposer/récupérer sur https://famille-mairesse.fr/nextcloud/index.php/s/5uC0RifEMdCnsUG
 
@@ -27,3 +31,7 @@ Welcome to the batch02 wiki!
 * retailler images addon «Augustin» [imagemagick] [demo en python] objectif 300x300
 
 # dépot sur NAS
+
+objectif mardi 13 : 
+* dataset clean [augustin]
+* librairies fonctionnelles fastai CNN 2018 [vincent]
