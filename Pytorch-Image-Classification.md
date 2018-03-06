@@ -40,3 +40,4 @@ to download :
   - not jpg, jpeg, png, bmp, gif
 * librairies fonctionnelles fastai CNN 2018 [vincent]
   - check quel format en entrée pour harmoniser les formats
+  - https://github.com/fastai/fastai/blob/master/courses/dl1/
