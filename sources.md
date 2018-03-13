@@ -10,3 +10,6 @@
 * cifar10/simplenet https://github.com/fastai/fastai/blob/master/courses/dl1/lesson7-cifar10.ipynb
 * resnext50 https://github.com/fastai/fastai/blob/master/courses/dl1/lesson1-rxt50.ipynb
 * resnes34/multilabel model https://github.com/fastai/fastai/blob/master/courses/dl1/lesson2-image_models.ipynb
+
+## setup enviro ##
+* https://github.com/howkhang/fastai-v2-setup/blob/master/README.md
